@@ -4,13 +4,7 @@
 - Kostas Tsigaridis, ([kostas.tsigaridis@columbia.edu](mailto:kostas.tsigaridis@columbia.edu))
 - Michael Schulz, ([michael.schulz@met.no](mailto:michael.schulz@met.no))
 
-## Submission deadlines
-- **Preindustrial AMIP:** TBD
-- **Preindustrial transient nudged:** TBD
-- **Preindustrial climatological nudged:** TBD
-- **Present-day AMIP:** TBD
-- **Present-day transient nudged:** TBD
-- **Present-day climatological nudged:** TBD
+## Submission deadline: January 22, 2026
 
 ## Motivation
 The model versions used for the different experiments are often not easily comparable. New model versions should be documented regularly to establish a state of the art comparison yearly. For this purpose AeroCom offers a semi-automatic platform with visualization via the AeroCom web interface. Evaluation with surface observations and AERONET observations will complete the documentation of emissions, removal, burden, lifetime of the major aerosol species.
